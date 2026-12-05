@@ -13,6 +13,7 @@
     google-chrome
     gimp-with-plugins
     krita
+    hugo
 
     # 游戏与运行环境
     osu-lazer-bin
