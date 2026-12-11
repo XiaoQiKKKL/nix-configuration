@@ -42,6 +42,7 @@
     bind
     rclone
     nmap
+    iperf3
     tcpdump
     tcping-go
     traceroute
