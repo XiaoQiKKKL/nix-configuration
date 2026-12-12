@@ -1,5 +1,5 @@
 {
-  import = [ ../../../../services/frp ];
+  imports = [ ../../../../services/frp ];
 
   services.frp.instances.client.enable = true;
 }

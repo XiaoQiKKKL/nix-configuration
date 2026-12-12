@@ -54,5 +54,19 @@
     };
   };
 
-  sops.secrets.frp_token = { };
+  systemd.services = {
+    frp-client.serviceConfig.SupplementaryGroups = [
+      "frp"
+    ];
+    frp-server.serviceConfig.SupplementaryGroups = [
+      "frp"
+    ];
+  };
+
+  users.groups.frp = { };
+
+  sops.secrets.frp_token = {
+    group = "frp";
+    mode = "0440";
+  };
 }
