@@ -14,10 +14,10 @@
 
     ../../../sys/drivers/nvidia-1060.nix
 
-    ../../../sys/docker
+    ../../../services/docker
     ../../../sys/kde
-    ../../../sys/qbittorrent
-    ../../../sys/tailscale
+    ../../../services/qbittorrent
+    ../../../services/tailscale
 
     # ./postgres-ess.nix
     # ./caddy

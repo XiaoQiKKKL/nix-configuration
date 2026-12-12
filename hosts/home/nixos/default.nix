@@ -17,16 +17,16 @@
     ../../../sys/drivers/touchpad.nix
 
     ../../../sys/flatpak
-    ../../../sys/docker
-    ../../../sys/sunshine
+    ../../../services/docker
+    ../../../services/sunshine
     #../../../sys/qbittorrent
     ../../../sys/steam
     ../../../sys/gamescope
-    #../../../sys/k3s
-    #../../../sys/postgresql
+    #../../../services/k3s
+    #../../../services/postgresql
     ../../../sys/niri
     ../../../sys/noctalia
-    ../../../sys/tailscale
+    ../../../services/tailscale
 
     #./postgres-ess.nix
     #./caddy
