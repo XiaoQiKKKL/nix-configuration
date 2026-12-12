@@ -12,16 +12,16 @@ proxy-providers:
             interval: ENC[AES256_GCM,data:aDgW,iv:dAxz8aQsGDTVJZFCRia3zA4GqDPSp50UXSIzyv6w/Ug=,tag:ZUtsarW7TIQzPE4RNKYvTA==,type:int]
         override:
             additional-prefix: ENC[AES256_GCM,data:CCGxcIfTmMnRK6A=,iv:z3vfxJjB7mGCs02L+f+mC49Pm/GG0yJeekbJ3KOVKAU=,tag:9kpW8YbIPY/NGzuo0Gz1cQ==,type:str]
-    provider2:
-        url: ENC[AES256_GCM,data:Tw34woPz4hDUK7COnB6f3NX5lmdrXVSR5ymSiy1P0ljcN79LqFBOK24yEyY2lbKL2M1SJoCHfPyLat9Ra//93ytTrCjUsdjd,iv:9lJQNdcGujCLGLdBZVDLYoOB8dhoArBojDaDuDZyCSc=,tag:34sgI8Tw8Vdy+VdBTz431w==,type:str]
-        type: ENC[AES256_GCM,data:P5IuYQ==,iv:JpghDSgq8UlXF/idMIvzHZaPs9wOhg5OPCBG+s+7xlo=,tag:MU+9qXcykP7v4nYCxdTjTg==,type:str]
-        interval: ENC[AES256_GCM,data:DSv7aps=,iv:MKaZ4onn9JZgFU7WTKdGEDJunGehClsh3XICcylDu8k=,tag:4siY2x2jh8e5d05VL4D2IA==,type:int]
-        health-check:
-            enable: ENC[AES256_GCM,data:eSqvyA==,iv:EJnM8uGvCskZA7OORr6lQSbWgdep8vSQOQ1JBIbsoF4=,tag:xpnYRKTQ/JgYAHNdH5vGRw==,type:bool]
-            url: ENC[AES256_GCM,data:TAzoj2SDY4nhuJ+OvK2gXN/z38C2fAXLGRe4Q/OUWdzjPkp6,iv:9eLY1kY/MeNPkRjd16cVwK8gUSY9xjVNqiKiapq3X24=,tag:XuowObwdNlUou/1/sKLcjQ==,type:str]
-            interval: ENC[AES256_GCM,data:B2AU,iv:bI/TXdM0f3GwLAreRdLTzbrtnppO3hD6DGVt7VoYF1g=,tag:6U2cY6Qe8rz5rkMIlQ4qOQ==,type:int]
-        override:
-            additional-prefix: ENC[AES256_GCM,data:Aw3BGi3XAWIcw1w=,iv:iayoZzfE4jVAb9IEHL5LutpVFBewLESmdz+oR0IJ+IQ=,tag:zDf8LwfTcebS5qSjC3KHqw==,type:str]
+#ENC[AES256_GCM,data:IZUif/hjskUvN6GUgdlW,iv:QuPxH9yLqWGoQnMy5IcZjUUhqZ55eyUWY3DekNyWp0Y=,tag:1dUzw6J8Ed3+6zZGk6w0Jg==,type:comment]
+#ENC[AES256_GCM,data:qqssoVNvUCj5Ew+Ajwk9jGxTYZ+ymLSdVucvv4+TQAybVNFrN6CA6zaL84jwlOlWvHBOO810BU7tda7g2461Gv8QjafPbEDsZzYud7INQhHmNGEx0ro=,iv:fBBYMrPJlZ6yn0h2wC6xAfSszCTZ7ndMHhC5WGibBiU=,tag:TrQghSDEQhvctwKnBTbegw==,type:comment]
+#ENC[AES256_GCM,data:pKoFIICERuwqHscAYvhgAIPRyw==,iv:w0mc913Twjsuef2hyhh0myVIYPa0quWzfYfj8e43OpY=,tag:Re0d/IMeYIpkeQoCUB18wQ==,type:comment]
+#ENC[AES256_GCM,data:310Sm+aQn1inJzLPss3e/RymY4ykZ6Sj,iv:cTGkWOkC7SEp7IgSzFMRaXtAiEV91G9N/GlWplspx/A=,tag:YZr3wFd/o0Z0BAUjoHo91g==,type:comment]
+#ENC[AES256_GCM,data:exjm3JCNTaU7vL3/hvdG7gbECtpCKw==,iv:Xe2AKeZXvhJ0YeJUtEOLvy0gkvYLpSp7wZMcxRPPVfs=,tag:w6ng7eZznV+36MMG6O3y3g==,type:comment]
+#ENC[AES256_GCM,data:3f6qxwU/mHd1Ah+TnFpm6Q7Gfb8d8pvZpg==,iv:CNhja2nJRc8zQWhb6wmuNYPIfmQka+fwbeOmDLUd538=,tag:Iu84+hrPEYdM0qhS92x+Hg==,type:comment]
+#ENC[AES256_GCM,data:n9YrKX0oIq59qhrIegO/Z0ZIqEcVVtwfLDIbqypttR7yVUEeLuTi249zX8K++AxGsCPAZH/y,iv:W68JZe6fF1kN8VisUpGFw/sc1UH4Sp2Jv9E+hDhRP8E=,tag:xEYLlf0VdhflKHr4kIE5Ag==,type:comment]
+#ENC[AES256_GCM,data:MZtp0g37IYZohq1b06gowm8iRHvGTyqXN80=,iv:IZc8Q/t7aidp/XqirW9LV2uzwgPocvonCUGHEx/aX9c=,tag:gFBGhPYX40md0DIkGDSgLg==,type:comment]
+#ENC[AES256_GCM,data:fJtHQ2WHstcv9aTwr0Ck0l96,iv:NbBQTH5nOfgvhj6g8rwzY5wZlG3d+cJUce698MaAFKg=,tag:ZGr6MtE0zDV9jyNRQsuosQ==,type:comment]
+#ENC[AES256_GCM,data:IgJOVFJfiEqgdpGNZ3N0AJrfiNHS72/axQhxysiopGlwKzqEACLekcI1pX/T,iv:yHg6IOac0u11DZ+mfoPepWM6IQ1SRkYuZC5S8E4sDaM=,tag:TG1jm+U9nkiWvsHi/zJn0Q==,type:comment]
 proxies:
     - name: ENC[AES256_GCM,data:vO+F714h,iv:Lfe1/VOJVgJKTkVrtWJP96nm15rP6OiY4Az6/Cl2MBw=,tag:Pw7j6YBoSdeLPvvqdLQANg==,type:str]
       type: ENC[AES256_GCM,data:4UmQkEwB,iv:9znNK8en2/gVgdEfD38lLXiDooBc2dhhTYaDypYVjR8=,tag:L+qCNAm1efXWYyH+49RGyA==,type:str]
@@ -377,7 +377,7 @@ sops:
             OMgp3iBVQIsqFmTsBdqrEDz2dZzTIvO8oWp8OcpcWtaUXGHOPmWhbQ==
             -----END AGE ENCRYPTED FILE-----
           recipient: age15kgceczsz93mtkt4w2w06nfnhcsvygs9mawjxse2x4d8k3590desmn88fd
-    lastmodified: "2026-11-07T16:25:14Z"
-    mac: ENC[AES256_GCM,data:QRJwUWQjk+iu9Wd2uuzgcIMRaGr3IwIbUAzzL799SChnF99gX3r1Wqw/8xqwgG8FxMQQYW6pMo/qDWpxB5NVJb1CJCAEXWOhjlzD+CX68pxCHEcUoABypSmqXFNGs0/XBWTWsH4nqly8A5upFegye3pAZAu4V75Tvqb2FzI9pJQ=,iv:vkSQGrHQRPTXgfCOdepfoFJARdrqYx7T337clqaHXfQ=,tag:JSN3qrXJCD8d+uiiqK8oEA==,type:str]
+    lastmodified: "2026-11-23T10:02:33Z"
+    mac: ENC[AES256_GCM,data:996FRIvcq+HdWuFPDJW5p5CRZY6M9Q6vX5EAXEI/cCJGTdoPpoQ45zHVUd2Vfn3F5z4voIBxy1nt9QCzhN+aM9ap4h3PKhKAa6RanJcOZ1fj+6P8Or9UzYtvWRzZyejQZafH6aiU8ZgYUvtzpsAkVnax7yhTJJBm/JR/25J8aa8=,iv:7tvc+2FvyCEx/yVIYhplc5jlarV3cQihdxwUcKxa5cI=,tag:MQ8t9QlbIa7SCc1CnqftjQ==,type:str]
     unencrypted_suffix: _unencrypted
     version: 3.13.3
