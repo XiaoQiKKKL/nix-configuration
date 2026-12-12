@@ -29,6 +29,7 @@
     ./data-mount.nix
     ./resolved.nix
     ./network.nix
+    ./frp
   ];
 
   networking.hostName = "homeserver"; # Define your hostname.
