@@ -18,11 +18,11 @@
     ../../../sys/kde
     ../../../services/qbittorrent
     ../../../services/tailscale
+    ../../../services/sing-box
 
     # ./postgres-ess.nix
     # ./caddy
     ./rclone.nix
-    ./sing-box
     ./mihomo
     ./kernel.nix
     ./wireguard.nix

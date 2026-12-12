@@ -27,10 +27,10 @@
     ../../../sys/niri
     ../../../sys/noctalia
     ../../../services/tailscale
+    ../../../services/sing-box
 
     #./postgres-ess.nix
     #./caddy
-    ./sing-box
     ./mihomo
     ./kernel.nix
   ];
