@@ -6,7 +6,7 @@
       settings = {
         serverAddr = "server.kkkl-mc.cn";
         serverPort = 7000;
-        transport.protocol = "quic";
+        #transport.protocol = "quic";
         auth.tokenSource.type = "file";
         auth.tokenSource.file.path = config.sops.secrets.frp_token.path;
 
