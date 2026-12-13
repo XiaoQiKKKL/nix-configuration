@@ -30,6 +30,8 @@
     ./resolved.nix
     ./network.nix
     ./frp
+
+    ../../../services/microvm
   ];
 
   networking.hostName = "homeserver"; # Define your hostname.
