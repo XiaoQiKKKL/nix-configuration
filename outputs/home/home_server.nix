@@ -1,6 +1,9 @@
 { nixpkgs, home-manager, ... }@inputs:
 nixpkgs.lib.nixosSystem {
-  specialArgs = { inherit inputs; };
+  specialArgs = {
+    inherit inputs;
+    self = inputs.self;
+  };
   modules = [
     {
       nixpkgs.config.android_sdk.accept_license = true;
