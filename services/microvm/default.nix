@@ -3,8 +3,8 @@
   imports = [ inputs.microvm.nixosModules.host ];
   microvm = {
     vms.k3s = {
-      flake = self;
-      updateFlake = "git+file:///etc/nixos";
+      evaluatedConfig = self.nixosConfigurations.k3s;
+      restartIfChanged = true;
     };
 
     autostart = [ "k3s" ];
