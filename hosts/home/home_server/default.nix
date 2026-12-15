@@ -31,7 +31,7 @@
     ./network.nix
     ./frp
 
-    ../../../services/microvm
+    ../../../services/microvm/k3s.nix
   ];
 
   networking.hostName = "homeserver"; # Define your hostname.

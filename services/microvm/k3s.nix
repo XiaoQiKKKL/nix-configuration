@@ -25,7 +25,7 @@
 
       addresses = [
         {
-          addressConfig.Address = "10.77.0.1/24";
+          Address = "10.77.0.1/24";
         }
       ];
 
