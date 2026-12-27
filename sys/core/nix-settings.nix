@@ -18,7 +18,7 @@
         "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
         "microvm.cachix.org-1:oXnBc6hRE3eX5rSYdRyMYXnfzcCxC7yKPTbZXALsqys="
       ];
-      http-connections = 16;
+      http-connections = 64;
       auto-optimise-store = true;
       trusted-users = [
         "root"
