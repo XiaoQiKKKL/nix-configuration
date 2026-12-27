@@ -1,0 +1,3 @@
+{
+  microvm.stateDir = "/mnt/microvm";
+}

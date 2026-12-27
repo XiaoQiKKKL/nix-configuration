@@ -30,6 +30,8 @@
     ./resolved.nix
     ./network.nix
     ./frp
+    ./patch/docker.nix
+    ./patch/microvm.nix
 
     ../../../services/microvm/k3s.nix
   ];
