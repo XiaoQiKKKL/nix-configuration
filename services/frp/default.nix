@@ -39,6 +39,13 @@
             localPort = 9900;
             remotePort = 9900;
           }
+          {
+            name = "matrix";
+            type = "tcp";
+            localIP = "10.77.0.2";
+            localPort = 8080;
+            remotePort = 9080;
+          }
         ];
       };
     };

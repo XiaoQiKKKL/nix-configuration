@@ -24,5 +24,6 @@
     openssl
     systemd
   ];
+
   programs.fish.enable = true;
 }
