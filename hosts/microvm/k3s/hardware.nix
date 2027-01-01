@@ -23,7 +23,7 @@
       {
         image = "var.img";
         mountPoint = "/var";
-        size = 20480;
+        size = 204800;
         fsType = "ext4";
       }
       {
