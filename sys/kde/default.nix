@@ -12,6 +12,7 @@
         wayland.enable = true;
       };
     };
+    baloo.enable = false;
   };
   xdg.portal = {
     extraPortals = [ pkgs.kdePackages.xdg-desktop-portal-kde ];
