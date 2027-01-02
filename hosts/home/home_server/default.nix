@@ -33,7 +33,7 @@
     ./patch/docker.nix
     ./patch/microvm.nix
 
-    ../../../services/microvm/k3s.nix
+    # ../../../services/microvm/k3s.nix
   ];
 
   networking.hostName = "homeserver"; # Define your hostname.
